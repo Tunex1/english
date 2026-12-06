@@ -1,0 +1,8 @@
+.notification-card{display:flex;align-items:center;gap:9px;padding:11px 9px;margin-bottom:8px;border:1px solid #30342b;border-radius:11px;background:#1a1d19}
+.notification-card-icon{width:29px;height:29px;display:grid;place-items:center;flex:none;border-radius:9px;background:#29311f;color:var(--green);font-size:15px}
+.notification-card-copy{min-width:0;flex:1}
+.notification-card-copy b{display:block;color:#e3e5dc;font-size:10px}
+.notification-card-copy small{display:block;color:#8e9187;font-size:9px;line-height:1.45;margin-top:3px}
+.notification-button{flex:none;padding:6px 8px;border:1px solid #46533a;border-radius:7px;background:#29311f;color:var(--green);font-size:9px;font-weight:700}
+.notification-button:hover{background:#354126}
+.notification-button:disabled{opacity:.55;cursor:default}

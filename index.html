@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <meta name="description" content="Sonderschule – dein persönlicher Englischkurs von Klasse 5 bis 10.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Sonderschule">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <title>Sonderschule — Englisch, das bleibt.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="notifications.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Sonderschule Startseite">
+        <span class="brand-mark">S<span>·</span></span>
+        <span class="brand-name">sonder<span>schule</span><small>ENGLISH CLUB</small></span>
+      </a>
+      <div class="nav-label">LERNBEREICH</div>
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">◫</span>Übersicht</button>
+        <button class="nav-item" data-view="course"><span class="nav-icon">▤</span>Mein Kurs</button>
+        <button class="nav-item" data-view="words"><span class="nav-icon">Aa</span>Wortschatz</button>
+      </nav>
+      <div class="sidebar-divider"></div>
+      <div class="nav-label">DEIN FORTSCHRITT</div>
+      <div class="sidebar-stat"><span class="stat-icon streak-icon">✳</span><span><b id="streakValue">0 Tage</b><small>Lernserie</small></span><span class="stat-arrow">↗</span></div>
+      <div class="sidebar-stat"><span class="stat-icon xp-icon">✦</span><span><b id="xpValue">0 XP</b><small>gesammelt</small></span><span class="stat-arrow">↗</span></div>
+      <div class="sidebar-bottom">
+        <div class="notification-card">
+          <div class="notification-card-icon">♧</div>
+          <div class="notification-card-copy"><b>Lernerinnerung</b><small id="notificationStatus">Noch nicht aktiviert</small></div>
+          <button class="notification-button" id="notificationButton">Aktivieren</button>
+        </div>
+        <div class="mini-profile"><div class="avatar">S</div><div><b>Dein Lernplatz</b><small>Schritt für Schritt</small></div><span class="more">···</span></div>
+        <div class="sidebar-note"><span>✦</span><p><b>Du schaffst das.</b><br>Ein bisschen jeden Tag macht einen großen Unterschied.</p></div>
+      </div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar"><button class="mobile-menu" id="mobileMenu" aria-label="Menü öffnen">☰</button><div class="breadcrumb">Dein Lernplatz <span>/</span> <b id="crumbCurrent">Übersicht</b></div><div class="top-right"><span class="today-label" id="todayLabel"></span><button class="icon-button" id="soundToggle" aria-label="Lerntipp anzeigen" title="Lerntipp">?</button><div class="top-avatar">S</div></div></header>
+      <div id="viewRoot"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
