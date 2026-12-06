@@ -1,4 +1,4 @@
-const CACHE = 'sonder-english-v1';
+const CACHE = 'sonder-english-v10';
 const FILES = [
   './', './index.html', './styles.css', './notifications.css', './app.js',
   './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'
